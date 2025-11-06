@@ -1,0 +1,74 @@
+/* App.css */
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #f7f7f7;
+}
+
+.container {
+  max-width: 520px;
+  margin: 0 auto;
+  background: white;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+h1 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.form {
+  display: grid;
+  gap: 10px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+
+input[type="text"],
+input[type="number"] {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-top: 6px;
+}
+
+.btn {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  background: #2b7cff;
+  color: white;
+  margin-top: 6px;
+}
+
+.output {
+  margin-top: 18px;
+  font-size: 15px;
+}
+
+.result {
+  margin-top: 8px;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.result.warning {
+  background: #ffe6e6;
+  color: #b00000;
+  border: 1px solid #f3bcbc;
+}
+
+.result.success {
+  background: #e9ffe8;
+  color: #016a16;
+  border: 1px solid #bfeec0;
+}
